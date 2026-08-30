@@ -14,11 +14,11 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://triva-ai.in'),
-  title: 'TRIVA AI — Coming Soon',
+  title: 'TRIVA AI — See. Think. Act.',
   description:
     'TRIVA AI is building a JARVIS-inspired robotic assistant designed to see, think, communicate, and act in the physical world.',
   openGraph: {
-    title: 'TRIVA AI — Coming Soon',
+    title: 'TRIVA AI — See. Think. Act.',
     description:
       'Intelligence is about to step into the real world. See. Think. Act.',
     url: 'https://triva-ai.in',
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'TRIVA AI — Coming Soon',
+    title: 'TRIVA AI — See. Think. Act.',
     description:
       'Intelligence is about to step into the real world. See. Think. Act.',
     images: ['/og.png'],

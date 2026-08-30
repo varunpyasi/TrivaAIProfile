@@ -7,7 +7,7 @@ const isCodexSeatbeltSandbox = process.env.CODEX_SANDBOX === 'seatbelt';
 const workerConfig = {
   name: 'triva-ai-profile',
   main: 'vinext/server/fetch-handler',
-  compatibility_date: '2026-08-30',
+  compatibility_date: '2026-05-22',
   compatibility_flags: ['nodejs_compat'],
 };
 
